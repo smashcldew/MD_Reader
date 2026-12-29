@@ -1,5 +1,7 @@
 # MD_Reader
 
+繁體中文 | [English](README.en.md)
+
 > If your Agent write a lot of .md documents that reader is helpful.
 
 一個 **預設唯讀** 的 Markdown 桌面閱讀器。AI Agent、筆記或專案文件產生了一大堆 `.md` 檔時，可以匯入整個資料夾，用左側檔案樹快速翻閱，不怕不小心改到內容。
